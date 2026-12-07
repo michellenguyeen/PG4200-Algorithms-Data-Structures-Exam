@@ -6,8 +6,8 @@ A Java project developed as part of an Algorithms and Data Structures exam - spr
 
 This project was developed together with one other student as part of the exam.
 
-Michelle (https://github.com/michellenguyeen)
-Braden (https://github.com/eBradenMcK)
+- Michelle (https://github.com/michellenguyeen)
+- Braden (https://github.com/eBradenMcK)
 
 ## Features
 
